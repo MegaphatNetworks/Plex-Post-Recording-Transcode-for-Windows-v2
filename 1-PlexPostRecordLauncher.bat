@@ -1,4 +1,4 @@
-@powershell.exe -ExecutionPolicy Bypass -file "%LOCALAPPDATA%\Plex Media Server\Scripts\1-PlexPostConvert.ps1" %1
+@powershell.exe -ExecutionPolicy Bypass -file "%LOCALAPPDATA%\Plex Media Server\Scripts\2-PlexPostConvert.ps1" %1
 
 
 
