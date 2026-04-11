@@ -15,3 +15,16 @@ Once PPRT4Win v2 is launched by Plex, it passes a single string of the TS file a
 
 I have noticed that a 1 hour long television program at 1080p uses about 3GB at a bitrate of roughly 11M.  The ffmpeg process reduces the bitrate to about 2.6M and the MKV is about 900MB.  So a 66% reduction with no noticeable loss of quality.  
 
+---
+
+## GETTING STARTED 
+It's pretty simple.  Really. 
+
+1. Find your `%LocalAppData%` folder by copying that (yes the % as well), click your START button and paste that.  it will open the folder `C:\Users\YOUR_USER_NAME\AppData\Local` folder.  All you need to do now is open the folder `Plex Media Server` and then open `Scripts`.  If `Scripts` does not exist, right click, New - Folder and name it `Scripts`.  But it should already be there.
+2. Download `1-PlexPostRecordLauncher.bat` and `2-PlexPostConvert.ps1` and save them in your scripts folder.
+3. Open Plex (web browser of course).
+4. Click ***Settings*** - ***Live TV & DVR*** - ***DVR Settings***
+5. Scroll halfway down and in the `Postprocessing script` box, paste **1-PlexPostRecordLauncher.bat**
+6. Click SAVE
+ 
+That really is it.
